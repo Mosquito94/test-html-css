@@ -1,0 +1,169 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: "Inter", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    border: none;
+    background-color: transparent;
+}
+
+/* ===================================================Шапка сайта============= */
+
+.header-logo {
+    background-color: rgb(44, 132, 255);
+    padding: 23px 0;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 20px;
+    color: #fff;
+}
+
+/* ===================================================Главная секция============= */
+.header {
+    background: #fafaff;
+    padding: 60px 0;
+    height: 1024px;
+}
+
+.main-text {
+    font-weight: 700;
+    font-size: 48px;
+    color: #303030;
+    margin: 20px 0;
+}
+
+.text {
+    font-weight: 400;
+    font-size: 18px;
+    color: #303030;
+}
+
+.main-img {
+    width: 715px;
+}
+
+.main {
+    background-color: #ffffff;
+    padding: 100px 0;
+}
+
+.selector {
+    background-image: url(/assets/img/ep_arrow-down.svg) no-repeat right 15px top 50%;
+    border: 1px solid rgba(48, 48, 48, 0.3);
+    border-radius: 5px;
+    width: 150px;
+    height: 36px;
+    padding: 8px 12px;
+   
+}
+
+.subtitle {
+    font-weight: 700;
+    font-size: 24px;
+    color: #303030;
+    padding: 0 0 25px 0;
+}
+
+ul {
+    list-style-image: url(/assets/img/solar_map-arrow-up-bold.svg);
+    padding: 0 20px;
+    font-weight: 400;
+    font-size: 16px;
+    color: #303030;
+}
+
+ol {
+    font-weight: 400;
+    font-size: 16px;
+    color: #303030;
+    padding: 0 20px;
+}
+
+.checkbox {
+    font-weight: 400;
+    font-size: 16px;
+    color: #303030;
+}
+
+.search {
+    background: rgba(255, 255, 255, 0);
+    border: 1px solid rgba(48, 48, 48, 0.3);
+    border-radius: 5px;
+    width: 330px;
+    height: 36px;
+    font-weight: 400;
+    font-size: 16px;
+    color: rgba(48, 48, 48, 0.2);
+    line-height: 22px;
+    font-family: inherit;
+}
+
+button {
+    background: #2965f1;
+    border-radius: 5px;
+    width: 125px;
+    height: 36px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #fff;
+}
+
+hr {
+    border: 1px solid rgba(48, 48, 48, 0.3);
+    height: 0px;
+    margin: 60px 0;
+}
+
+.table {
+    border: 1px solid #95a1bb;;
+    width: 300px;
+    height: 196px;
+    border-collapse: collapse;
+}
+
+th {
+    font-weight: 700;
+    font-size: 14px;
+    text-align: center;
+    color: #303030;
+}
+
+td {
+    font-weight: 400;
+    font-size: 14px;
+    color: #303030;
+    text-align: left;
+    padding: 11px 15px 12px 15px;
+}
+
+
+/* ===================================================Подвал============= */
+
+.footer {
+    background: rgba(163, 167, 255, 0.3);
+    height: 70px;
+    padding: 26px 0;
+}
+
+.url {
+    font-weight: 400;
+    font-size: 14px;
+    color: #2965f1;
+}

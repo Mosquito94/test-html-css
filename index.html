@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style.css">
+    <title>It-incubator precourse</title>
+</head>
+<body>
+    <header class="header-logo">
+        <span class="logo">IT-INCUBATOR</span>
+    </header>
+
+    <section class="header" data-cy="hw1-section-main-pre">
+        <h1 class="main-text">Комаров Андрей Григорьевич</h1>
+        <p class="text">Работаю логистом. В свободное время учусь в IT-INCUBATOR-е, сейчас в спринте по HTML и CSS</p>
+        <img class="main-img" src="https://png.pngtree.com/thumb_back/fh260/background/20230610/pngtree-picture-of-a-blue-bird-on-a-black-background-image_2937385.jpg" alt="фото птицы" />
+    </section>
+
+    <section class="main" data-cy="hw1-section-about-pre">
+        <form class="form">
+            <select class="selector" name="city" id="city-select">
+                <option value="Gomel">Gomel</option>
+                <option selected value="Minsk">Minsk</option section>
+                <option value="Brest">Brest</option>
+                <option value="Vitebsk">Vitebsk</option>
+                <option value="Grodno">Grodno</option>
+                <option value="Mogilev">Mogilev</option>
+            </select>
+        </form>
+        <div data-cy="hw1-unordered-list-box-pre">
+            <h2 class="subtitle">Любимые породы собак</h2>
+            <ul>
+                <li>Сиба ину</li>
+                <li>Доберман</li>
+                <li>Вельш-корги</li>
+            </ul>
+        </div>
+        <div data-cy="hw1-ordered-list-box-pre">
+            <h2 class="subtitle">Любимые фильмы</h2>
+            <ol>
+                <li>Властелин колец</li>
+                <li>Такси</li>
+                <li>Константин</li>
+            </ol>
+        </div>
+        <div data-cy="hw1-skills-box-pre">
+            <h2 class="subtitle">Мои скиллы</h2>
+            <form>
+                <label for="HTML">
+                    <input type="checkbox" checked>
+                    <span>HTML</span>
+                </label>
+                <label for="CSS">
+                    <input class="checkbox" type="checkbox" checked>
+                    <span>CSS</span>
+                </label>
+                <label for="JS">
+                    <input class="checkbox" type="checkbox">
+                    <span>JS</span>
+                </label>
+                <label for="React">
+                    <input class="checkbox" type="checkbox">
+                    <span>React</span>
+                </label>
+                <label for="Angular">
+                    <input class="checkbox" type="checkbox">
+                    <span>Angular</span>
+                </label>
+            </form>
+        </div>
+            <form action="">
+                <input class="search" placeholder="Новый скилл" type="search">
+                <button>Добавить</button>
+                <hr>
+            </form>
+        <table class="table" border="1" data-cy="hw-about-table-pre">
+            <tr>
+                <th>№</th><th>Наиминование</th><th>Количество</th>
+            </tr>
+            <tr>
+                <td>1</td><td>Мониторов</td><td>8</td>
+            </tr>
+            <tr>
+                <td>2</td><td>Клавиатур</td><td>4</td>
+            </tr>
+            <tr>
+                <td>3</td><td>Стульев</td><td>4</td>
+            </tr>
+            <tr>
+                <td colspan="2">Итого:</td><td>16</td>
+            </tr>
+        </table>
+    </section>
+    <footer class="footer" data-cy="hw-footer-pre">
+        <a class="url" href="https://it-incubator.io/">it-incubator.io</a>
+    </footer>
+</body>
+</html>
